@@ -9,7 +9,9 @@ export ENABLE_CLAUDEAI_MCP_SERVERS=false
 export ENABLE_TOOL_SEARCH=false
 # .mcp.json starts node by absolute path, so node need not be on PATH.
 export PATH="$HOME/.local/bin:/usr/bin:/bin:/usr/sbin:/sbin"
-exec "$HOME/.local/bin/claude" remote-control \
+# Native install location by default; set CLAUDE_BIN if claude lives elsewhere.
+CLAUDE_BIN="${CLAUDE_BIN:-$HOME/.local/bin/claude}"
+exec "$CLAUDE_BIN" remote-control \
   --name whatsapp \
   --spawn same-dir \
   --permission-mode auto \
