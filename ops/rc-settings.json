@@ -1,0 +1,20 @@
+{
+  "permissions": {
+    "defaultMode": "auto",
+    "disableBypassPermissionsMode": "disable",
+    "allow": ["mcp__whatsapp__*"],
+    "deny": ["Bash","Read","Write","Edit","Glob","Grep","NotebookEdit","WebFetch","WebSearch",
+             "Agent","Skill","Workflow","Monitor","SendMessage","ListAgents","CronCreate","CronDelete",
+             "CronList","ScheduleWakeup","RemoteTrigger","PowerShell","REPL","LSP","Artifact","CodeHost",
+             "SendUserFile","ReadMcpResourceTool","ListMcpResourcesTool","TaskCreate","TaskGet","TaskList",
+             "TaskOutput","TaskStop","TaskUpdate","EnterWorktree","ExitWorktree","PushNotification",
+             "ToolSearch","AskUserQuestion","TodoWrite","EnterPlanMode","ExitPlanMode",
+             "McpTaskCheck","ReportFindings","mcp__claude-code-remote",
+             "SendToProject","SendToProjectContext","FetchInboxMessage","ReadNotifications","MarkChapter"]
+  },
+  "cleanupPeriodDays": 1,
+  "disableClaudeAiConnectors": true,
+  "disableAllHooks": true,
+  "enabledPlugins": { "vercel@synced": false },
+  "enabledMcpjsonServers": ["whatsapp"]
+}
